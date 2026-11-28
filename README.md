@@ -1,7 +1,12 @@
 ## Hi there, welcome to my profile! 👋
 
+<div align="center">
+  
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=SinaYousefian&show_icons=true&include_all_commits=true&theme=react)](https://github-stats-extended.vercel.app/api?username=SinaYousefian&show_icons=true&include_all_commits=true&theme=react)
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=SinaYousefian&langs_count=6&theme=react)](https://github-stats-extended.vercel.app/api/top-langs?username=SinaYousefian&langs_count=6&theme=react)
+
+</div>
 
 <!--
 **SinaYousefian/SinaYousefian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
